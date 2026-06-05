@@ -1,0 +1,45 @@
+{
+  "phonedata": [
+    {
+      "name": "Dileep",
+      "email": "dileep@gmail.com",
+      "phone": "7680907054",
+      "dob": "20-01-2003",
+      "city": "SKHT",
+      "state": "AP",
+      "country": "India",
+      "id": "MIymWMyW59g"
+    },
+    {
+      "name": "Theja",
+      "email": "thejadama3@gmail.com",
+      "phone": "06301669948",
+      "dob": "22-09-2001",
+      "city": "Tirupati",
+      "state": "India",
+      "country": "India",
+      "id": "PvphWAz5a60"
+    },
+    {
+      "name": "Ganga",
+      "email": "ganga@gmail.com",
+      "phone": "6475784790",
+      "dob": "22-09-2001",
+      "city": "Tirupati",
+      "state": "AP",
+      "country": "India",
+      "id": "YYAErBHq_eY"
+    },
+    {
+      "name": "Keerthi",
+      "email": "keerthi@gmail.com",
+      "phone": "3748978498",
+      "dob": "04-08-2002",
+      "city": "Tirupati",
+      "state": "AP",
+      "country": "India",
+      "id": "j7wE4VXUxsw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
